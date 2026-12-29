@@ -2,12 +2,12 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7CF6,50:78A9F8,100:65D6C5&height=205&section=header&text=SAM%20REZAEI&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=59&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=7667F4&center=true&vCenter=true&width=650&lines=Backend+Developer;JavaScript+%7C+TypeScript;Node.js+%7C+PostgreSQL;Building+APIs+with+purpose." />
+<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=18&duration=2800&pause=900&color=7667F4&center=true&vCenter=true&width=650&lines=Backend+Developer;JavaScript+%7C+TypeScript;Node.js+%7C+PostgreSQL;Building+APIs+with+purpose." />
 
 <br/>
 
-<a href="https://github.com/sam-rezaei"><img src="https://img.shields.io/badge/GitHub-My%20Profile-7667F4?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://github.com/sam-rezaei?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-42BFAF?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/sam-rezaei"><img src="https://img.shields.io/badge/GitHub-My%20Profile-7667F4?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/sam-rezaei?tab=repositories"><img src="https://img.shields.io/badge/My%20Projects-Explore-42BFAF?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
@@ -19,9 +19,9 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hey, I'm Sam! 👋
+<h2>Hey, I'm Sam! 👋</h2>
 
-**Backend Developer**
+<h3>Backend Developer</h3>
 
 I'm interested in backend engineering, API development, and relational database design.
 
@@ -62,11 +62,9 @@ I enjoy building server-side applications, working with structured data, and und
 
 *Explore the tools and technologies behind my development journey.*
 
-<br/>
+</div>
 
 ### ✦ PROGRAMMING LANGUAGES
-
-</div>
 
 <table>
 <tr>
@@ -108,11 +106,7 @@ I enjoy building server-side applications, working with structured data, and und
 </tr>
 </table>
 
-<div align="center">
-
 ### ✦ BACKEND DEVELOPMENT
-
-</div>
 
 <table>
 <tr>
@@ -154,11 +148,7 @@ I enjoy building server-side applications, working with structured data, and und
 </tr>
 </table>
 
-<div align="center">
-
 ### ✦ DATABASE ENGINEERING
-
-</div>
 
 <table>
 <tr>
@@ -182,11 +172,7 @@ I enjoy building server-side applications, working with structured data, and und
 </tr>
 </table>
 
-<div align="center">
-
 ### ✦ DEVELOPMENT TOOLS
-
-</div>
 
 <table>
 <tr>
@@ -347,7 +333,7 @@ View all repositories →
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=7667F4&center=true&vCenter=true&width=600&lines=ALWAYS+BUILDING.;ALWAYS+LEARNING.;ALWAYS+IMPROVING."/>
+<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=19&duration=3000&pause=1000&color=7667F4&center=true&vCenter=true&width=600&lines=ALWAYS+BUILDING.;ALWAYS+LEARNING.;ALWAYS+IMPROVING."/>
 
 <br/>
 
