@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<!-- ABSTRACT ANIMATED HEADER -->
+<!-- ABSTRACT HEADER -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:8B7CF6,48:579CF6,100:65D6C5&height=230&section=header&text=SAM%20REZAEI&fontSize=55&fontColor=FFFFFF&fontFamily=Manrope&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=60&animation=scaleIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=7667F4&center=true&vCenter=true&width=700&lines=DESIGNING+BACKEND+SYSTEMS;BUILDING+RELIABLE+APIS;WORKING+WITH+POSTGRESQL;ALWAYS+LEARNING%2C+ALWAYS+BUILDING."/>
+<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=18&duration=3000&pause=1000&color=7667F4&center=true&vCenter=true&width=700&lines=DESIGNING+BACKEND+SYSTEMS;BUILDING+RELIABLE+APIS;WORKING+WITH+POSTGRESQL;ALWAYS+LEARNING%2C+ALWAYS+BUILDING."/>
 
 <br/>
 
@@ -31,23 +31,17 @@
 
 <h3>Backend Developer</h3>
 
-<p>
 I'm interested in backend engineering, API development, and relational database design.
-</p>
 
-<p>
 I enjoy building server-side applications, working with structured data, and understanding how modern software systems work.
-</p>
 
-<strong>Currently focusing on:</strong>
+**Currently focusing on:**
 
-<ul>
-<li>JavaScript & TypeScript</li>
-<li>Node.js & Express</li>
-<li>PostgreSQL & SQL</li>
-<li>REST API Development</li>
-<li>Backend Architecture</li>
-</ul>
+- JavaScript & TypeScript
+- Node.js & Express
+- PostgreSQL & SQL
+- REST API Development
+- Backend Architecture
 
 <br/>
 
@@ -76,15 +70,12 @@ I enjoy building server-side applications, working with structured data, and und
 
 *Explore the tools and technologies behind my development journey.*
 
-<br/>
+</div>
 
 ### ✦ PROGRAMMING LANGUAGES
 
-</div>
-
 <table>
 <tr>
-
 <td align="center" width="50%">
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
@@ -124,19 +115,13 @@ I enjoy building server-side applications, working with structured data, and und
 <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 
 </td>
-
 </tr>
 </table>
 
-<div align="center">
-
 ### ✦ BACKEND DEVELOPMENT
-
-</div>
 
 <table>
 <tr>
-
 <td align="center" width="50%">
 
 <a href="https://nodejs.org/en/learn">
@@ -176,19 +161,13 @@ I enjoy building server-side applications, working with structured data, and und
 <img src="https://img.shields.io/badge/EXPRESS-333333?style=flat-square&logo=express&logoColor=white"/>
 
 </td>
-
 </tr>
 </table>
 
-<div align="center">
-
 ### ✦ DATABASE ENGINEERING
-
-</div>
 
 <table>
 <tr>
-
 <td align="center">
 
 <a href="https://www.postgresql.org/docs/">
@@ -208,15 +187,10 @@ I enjoy building server-side applications, working with structured data, and und
 <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 
 </td>
-
 </tr>
 </table>
 
-<div align="center">
-
 ### ✦ DEVELOPMENT TOOLS
-
-</div>
 
 <table>
 <tr>
@@ -287,29 +261,25 @@ I enjoy building server-side applications, working with structured data, and und
 
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/01-API%20ENGINEERING-7667F4?style=flat-square"/>
+<img src="https://img.shields.io/badge/01-API%20ENGINEERING-7667F4?style=for-the-badge"/>
 
 <h3>⚡ API Development</h3>
 
-<p>
 Building structured APIs and connecting applications with backend services.
-</p>
 
-<code>REST API</code> <code>HTTP</code> <code>Routing</code>
+`REST API` `HTTP` `Routing`
 
 </td>
 
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-DATABASE%20DESIGN-42BFAF?style=flat-square"/>
+<img src="https://img.shields.io/badge/02-DATABASE%20DESIGN-42BFAF?style=for-the-badge"/>
 
 <h3>🗄️ Database Engineering</h3>
 
-<p>
 Designing relational structures and working with data using SQL.
-</p>
 
-<code>PostgreSQL</code> <code>SQL</code> <code>Data Modeling</code>
+`PostgreSQL` `SQL` `Data Modeling`
 
 </td>
 
@@ -319,29 +289,25 @@ Designing relational structures and working with data using SQL.
 
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/03-SECURITY%20%26%20AUTH-FF879B?style=flat-square"/>
+<img src="https://img.shields.io/badge/03-SECURITY%20%26%20AUTH-FF879B?style=for-the-badge"/>
 
 <h3>🔐 Application Security</h3>
 
-<p>
 Exploring authentication, authorization, and secure application design.
-</p>
 
-<code>Authentication</code> <code>Authorization</code>
+`Authentication` `Authorization`
 
 </td>
 
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/04-BACKEND%20ARCHITECTURE-579CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/04-BACKEND%20ARCHITECTURE-579CF6?style=for-the-badge"/>
 
 <h3>⚙️ Backend Architecture</h3>
 
-<p>
 Learning to develop organized, maintainable, and modular applications.
-</p>
 
-<code>Clean Code</code> <code>Modular Design</code>
+`Clean Code` `Modular Design`
 
 </td>
 
@@ -350,48 +316,159 @@ Learning to develop organized, maintainable, and modular applications.
 
 ---
 
-## 04 / FEATURED PROJECTS
+## 04 / PROJECT SHOWCASE
 
 <div align="center">
+
+<img src="https://img.shields.io/badge/SELECTED_WORK-01-7667F4?style=for-the-badge&labelColor=F0EDFF"/>
+
+<br/><br/>
+
+<table>
+<tr>
+<td width="100%" align="center">
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=js,html,css&perline=3" height="55" alt="Project technologies"/>
+
+<h2>Guess My Number</h2>
+
+<p>A JavaScript project from my development journey.</p>
+
+<img src="https://img.shields.io/badge/HTML-TECHNOLOGY-EA6C35?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-TECHNOLOGY-3987D8?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-TECHNOLOGY-F0CF45?style=flat-square&logo=javascript&logoColor=222222"/>
+
+<br/><br/>
 
 <a href="https://github.com/sam-rezaei/guess-my-number">
-
-<img src="https://img.shields.io/badge/GUESS%20MY%20NUMBER-EXPLORE%20PROJECT-7667F4?style=for-the-badge&logo=github&logoColor=white"/>
-
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7667F4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
+</td>
+</tr>
+</table>
+
+<br/>
+
 <a href="https://github.com/sam-rezaei?tab=repositories">
-<strong>View all repositories →</strong>
+<img src="https://img.shields.io/badge/MORE%20PROJECTS-EXPLORE%20ALL-42BFAF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 05 / GITHUB
+## 05 / GITHUB DASHBOARD
 
 <div align="center">
 
-<a href="https://github.com/sam-rezaei?tab=repositories">Repositories</a>
+*Explore my development activity and repositories.*
 
-&nbsp; ✦ &nbsp;
+<br/>
 
-<a href="https://github.com/sam-rezaei?tab=overview">Contributions</a>
+<table>
+<tr>
 
-&nbsp; ✦ &nbsp;
+<td align="center" width="50%">
 
-<a href="https://github.com/sam-rezaei?tab=stars">Stars</a>
+<a href="https://github.com/sam-rezaei?tab=repositories">
+
+<img src="https://img.shields.io/badge/01-REPOSITORIES-7667F4?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/ALWAYS-LEARNING-7667F4?style=flat-square"/>
-<img src="https://img.shields.io/badge/ALWAYS-BUILDING-42BFAF?style=flat-square"/>
+<strong>Project Collection</strong>
+
+<br/>
+
+<sub>Explore my repositories and source code.</sub>
+
+<br/><br/>
+
+</td>
+
+<td align="center" width="50%">
+
+<a href="https://github.com/sam-rezaei?tab=overview">
+
+<img src="https://img.shields.io/badge/02-CONTRIBUTIONS-42BFAF?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+<br/><br/>
+
+<strong>Development Activity</strong>
+
+<br/>
+
+<sub>Explore my public contribution activity.</sub>
+
+<br/><br/>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center" width="50%">
+
+<a href="https://github.com/sam-rezaei">
+
+<img src="https://img.shields.io/badge/03-PROFILE-579CF6?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+<br/><br/>
+
+<strong>My GitHub Profile</strong>
+
+<br/>
+
+<sub>Visit my complete developer profile.</sub>
+
+<br/><br/>
+
+</td>
+
+<td align="center" width="50%">
+
+<a href="https://github.com/sam-rezaei?tab=stars">
+
+<img src="https://img.shields.io/badge/04-STARRED-FF879B?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+<br/><br/>
+
+<strong>Favorite Repositories</strong>
+
+<br/>
+
+<sub>Discover projects I've starred.</sub>
+
+<br/><br/>
+
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=16&duration=2800&pause=1000&color=7667F4&center=true&vCenter=true&width=550&lines=EXPLORE.+CREATE.+CONTRIBUTE."/>
 
 </div>
 
 ---
+
+## 06 / FINAL THOUGHTS
 
 <div align="center">
 
@@ -403,7 +480,7 @@ Learning to develop organized, maintainable, and modular applications.
 
 <br/><br/>
 
-<!-- GEOMETRIC ANIMATED FOOTER - NO WAVE -->
+<!-- GEOMETRIC CHECKERED FOOTER -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=checkered&color=0:65D6C5,50:579CF6,100:8B7CF6&height=110&section=footer&text=KEEP%20BUILDING&fontSize=23&fontColor=FFFFFF&fontFamily=Manrope&animation=twinkling"/>
 
