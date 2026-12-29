@@ -38,79 +38,32 @@ I enjoy understanding how systems work behind the scenes, designing structured d
 
 ## `02` — TECHNOLOGY STACK
 
-<div align="center">
+\<div align="center">
+
+**Click any icon to explore its official documentation.**
 
 ### PROGRAMMING LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=js,ts" />
+\<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)" target="\_blank">
+\<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="55" alt="JavaScript" title="Learn JavaScript"/>
+\</a>
+\&nbsp;\&nbsp;
+\<a href="[https://www.typescriptlang.org/docs/handbook/intro.html](https://www.typescriptlang.org/docs/handbook/intro.html)" target="\_blank">
+\<img src="[https://skillicons.dev/icons?i=ts](https://skillicons.dev/icons?i=ts)" width="55" alt="TypeScript" title="Learn TypeScript"/>
+\</a>
 
 ### BACKEND DEVELOPMENT
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs" />
+\<a href="[https://nodejs.org/learn/getting-started/introduction-to-nodejs](https://nodejs.org/learn/getting-started/introduction-to-nodejs)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" width="55" alt="Node.js" title="Learn Node.js"/> \</a> \&nbsp;\&nbsp; \<a href="[https://docs.nestjs.com/first-steps](https://docs.nestjs.com/first-steps)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=nestjs](https://skillicons.dev/icons?i=nestjs)" width="55" alt="NestJS" title="Learn NestJS"/> \</a>
 
 ### DATABASE
 
-<img src="https://skillicons.dev/icons?i=postgres" />
+\<a href="[https://www.postgresql.org/docs/current/tutorial.html](https://www.postgresql.org/docs/current/tutorial.html)" target="\_blank">
+\<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" width="55" alt="PostgreSQL" title="Learn PostgreSQL"/>
+\</a>
 
 ### DEVELOPMENT TOOLS
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+\<a href="[https://git-scm.com/docs/gittutorial](https://git-scm.com/docs/gittutorial)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="55" alt="Git" title="Learn Git"/> \</a> \&nbsp;\&nbsp; \<a href="[https://docs.github.com/en/get-started/start-your-journey/what-is-github](https://docs.github.com/en/get-started/start-your-journey/what-is-github)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="55" alt="GitHub" title="Learn GitHub"/> \</a> \&nbsp;\&nbsp; \<a href="[https://code.visualstudio.com/docs](https://code.visualstudio.com/docs)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" width="55" alt="VS Code" title="Learn VS Code"/> \</a> \&nbsp;\&nbsp; \<a href="[https://learning.postman.com/docs/getting-started/overview/](https://learning.postman.com/docs/getting-started/overview/)" target="\_blank"> \<img src="[https://skillicons.dev/icons?i=postman](https://skillicons.dev/icons?i=postman)" width="55" alt="Postman" title="Learn Postman"/> \</a>
 
-</div>
-
-## `03` — WHAT I'M FOCUSING ON
-
-| AREA | FOCUS |
-|:---|:---|
-| Backend | Node.js & NestJS |
-| Programming | JavaScript & TypeScript |
-| Database | PostgreSQL & SQL |
-| API | RESTful API Development |
-| Security | Authentication & Authorization |
-| Architecture | Clean & Maintainable Code |
-
-## `04` — FEATURED WORK
-
-<div align="center">
-
-<a href="https://github.com/sam-rezaei">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sam-rezaei&repo=guess-my-number&theme=transparent&hide_border=true&title_color=5EEAD4&text_color=CBD5E1&icon_color=5EEAD4" />
-</a>
-
-</div>
-
-**Currently working on:** FEEC — Backend API development.
-
-## `05` — GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sam-rezaei&show_icons=true&hide_border=true&theme=transparent&bg_color=0B1020&title_color=5EEAD4&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sam-rezaei&layout=compact&hide_border=true&theme=transparent&bg_color=0B1020&title_color=5EEAD4&text_color=CBD5E1" />
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=sam-rezaei&theme=transparent&hide_border=true&background=0B1020&ring=5EEAD4&fire=38BDF8&currStreakLabel=5EEAD4&sideLabels=CBD5E1&dates=94A3B8" />
-
-</div>
-
-## `06` — CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sam-rezaei&bg_color=0B1020&color=5EEAD4&line=0D9488&point=38BDF8&area=true&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-### `ALWAYS BUILDING. ALWAYS LEARNING.`
-
-*Turning ideas into working systems.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:123047,100:0B1020&height=110&section=footer" />
-
-</div>
+\</div>
