@@ -46,4 +46,98 @@ I enjoy understanding how systems work behind the scenes, designing structured d
 ### PROGRAMMING LANGUAGES
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide">
-<img src="https://skillicons.dev/icons?i=js" width="60" alt="JavaScript" title="Java
+<img src="https://skillicons.dev/icons?i=js" width="60" alt="JavaScript" title="JavaScript Documentation"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.typescriptlang.org/docs/">
+<img src="https://skillicons.dev/icons?i=ts" width="60" alt="TypeScript" title="TypeScript Documentation"/>
+</a>
+
+### BACKEND DEVELOPMENT
+
+<a href="https://nodejs.org/en/learn">
+<img src="https://skillicons.dev/icons?i=nodejs" width="60" alt="Node.js" title="Node.js Documentation"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://docs.nestjs.com/">
+<img src="https://skillicons.dev/icons?i=nestjs" width="60" alt="NestJS" title="NestJS Documentation"/>
+</a>
+
+### DATABASE
+
+<a href="https://www.postgresql.org/docs/">
+<img src="https://skillicons.dev/icons?i=postgres" width="60" alt="PostgreSQL" title="PostgreSQL Documentation"/>
+</a>
+
+### DEVELOPMENT TOOLS
+
+<a href="https://git-scm.com/doc">
+<img src="https://skillicons.dev/icons?i=git" width="60" alt="Git" title="Git Documentation"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://docs.github.com/en">
+<img src="https://skillicons.dev/icons?i=github" width="60" alt="GitHub" title="GitHub Documentation"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://code.visualstudio.com/docs">
+<img src="https://skillicons.dev/icons?i=vscode" width="60" alt="VS Code" title="VS Code Documentation"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://learning.postman.com/docs/">
+<img src="https://skillicons.dev/icons?i=postman" width="60" alt="Postman" title="Postman Documentation"/>
+</a>
+
+</div>
+
+## `03` — WHAT I'M FOCUSING ON
+
+| AREA | FOCUS |
+|:---|:---|
+| Backend | Node.js & NestJS |
+| Programming | JavaScript & TypeScript |
+| Database | PostgreSQL & SQL |
+| API | RESTful API Development |
+| Security | Authentication & Authorization |
+| Architecture | Clean & Maintainable Code |
+
+## `04` — FEATURED PROJECTS
+
+<div align="center">
+
+<a href="https://github.com/sam-rezaei/guess-my-number">
+
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=sam-rezaei&repo=guess-my-number&theme=tokyonight&hide_border=true" width="100%" alt="Guess My Number Project"/>
+
+</a>
+
+</div>
+
+## `05` — GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=sam-rezaei&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sam-rezaei&layout=compact&hide_border=true&theme=tokyonight" />
+
+</div>
+
+## `06` — CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sam-rezaei&bg_color=0B1020&color=5EEAD4&line=0D9488&point=38BDF8&area=true&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `ALWAYS BUILDING. ALWAYS LEARNING.`
+
+*Turning ideas into working systems.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9488,50:123047,100:0B1020&height=110&section=footer" />
+
+</div>
