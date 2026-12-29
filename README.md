@@ -1,13 +1,21 @@
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B7CF6,50:78A9F8,100:65D6C5&height=205&section=header&text=SAM%20REZAEI&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=14&descAlignY=59&animation=fadeIn" />
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=18&duration=2800&pause=900&color=7667F4&center=true&vCenter=true&width=650&lines=Backend+Developer;JavaScript+%7C+TypeScript;Node.js+%7C+PostgreSQL;Building+APIs+with+purpose." />
+<!-- ABSTRACT ANIMATED HEADER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:8B7CF6,48:579CF6,100:65D6C5&height=230&section=header&text=SAM%20REZAEI&fontSize=55&fontColor=FFFFFF&fontFamily=Manrope&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=60&animation=scaleIn"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=7667F4&center=true&vCenter=true&width=700&lines=DESIGNING+BACKEND+SYSTEMS;BUILDING+RELIABLE+APIS;WORKING+WITH+POSTGRESQL;ALWAYS+LEARNING%2C+ALWAYS+BUILDING."/>
 
 <br/>
 
-<a href="https://github.com/sam-rezaei"><img src="https://img.shields.io/badge/GitHub-My%20Profile-7667F4?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/sam-rezaei?tab=repositories"><img src="https://img.shields.io/badge/My%20Projects-Explore-42BFAF?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/sam-rezaei">
+<img src="https://img.shields.io/badge/GITHUB-MY%20PROFILE-7667F4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/sam-rezaei?tab=repositories">
+<img src="https://img.shields.io/badge/MY-PROJECTS-42BFAF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -23,17 +31,23 @@
 
 <h3>Backend Developer</h3>
 
+<p>
 I'm interested in backend engineering, API development, and relational database design.
+</p>
 
+<p>
 I enjoy building server-side applications, working with structured data, and understanding how modern software systems work.
+</p>
 
-**Currently focusing on:**
+<strong>Currently focusing on:</strong>
 
-- JavaScript & TypeScript
-- Node.js & Express
-- PostgreSQL & SQL
-- REST API Development
-- Backend Architecture
+<ul>
+<li>JavaScript & TypeScript</li>
+<li>Node.js & Express</li>
+<li>PostgreSQL & SQL</li>
+<li>REST API Development</li>
+<li>Backend Architecture</li>
+</ul>
 
 <br/>
 
@@ -62,12 +76,15 @@ I enjoy building server-side applications, working with structured data, and und
 
 *Explore the tools and technologies behind my development journey.*
 
-</div>
+<br/>
 
 ### ✦ PROGRAMMING LANGUAGES
 
+</div>
+
 <table>
 <tr>
+
 <td align="center" width="50%">
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
@@ -76,7 +93,9 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**JavaScript**
+<strong>JavaScript</strong>
+
+<br/>
 
 <sub>PROGRAMMING LANGUAGE</sub>
 
@@ -94,7 +113,9 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**TypeScript**
+<strong>TypeScript</strong>
+
+<br/>
 
 <sub>PROGRAMMING LANGUAGE</sub>
 
@@ -103,13 +124,19 @@ I enjoy building server-side applications, working with structured data, and und
 <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 
 </td>
+
 </tr>
 </table>
 
+<div align="center">
+
 ### ✦ BACKEND DEVELOPMENT
+
+</div>
 
 <table>
 <tr>
+
 <td align="center" width="50%">
 
 <a href="https://nodejs.org/en/learn">
@@ -118,7 +145,9 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**Node.js**
+<strong>Node.js</strong>
+
+<br/>
 
 <sub>JAVASCRIPT RUNTIME</sub>
 
@@ -136,7 +165,9 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**Express**
+<strong>Express</strong>
+
+<br/>
 
 <sub>BACKEND FRAMEWORK</sub>
 
@@ -145,13 +176,19 @@ I enjoy building server-side applications, working with structured data, and und
 <img src="https://img.shields.io/badge/EXPRESS-333333?style=flat-square&logo=express&logoColor=white"/>
 
 </td>
+
 </tr>
 </table>
 
+<div align="center">
+
 ### ✦ DATABASE ENGINEERING
+
+</div>
 
 <table>
 <tr>
+
 <td align="center">
 
 <a href="https://www.postgresql.org/docs/">
@@ -160,7 +197,9 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**PostgreSQL**
+<strong>PostgreSQL</strong>
+
+<br/>
 
 <sub>RELATIONAL DATABASE</sub>
 
@@ -169,13 +208,19 @@ I enjoy building server-side applications, working with structured data, and und
 <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
 
 </td>
+
 </tr>
 </table>
 
+<div align="center">
+
 ### ✦ DEVELOPMENT TOOLS
+
+</div>
 
 <table>
 <tr>
+
 <td align="center" width="25%">
 
 <a href="https://git-scm.com/doc">
@@ -184,7 +229,7 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**Git**
+<strong>Git</strong>
 
 </td>
 
@@ -196,7 +241,7 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**GitHub**
+<strong>GitHub</strong>
 
 </td>
 
@@ -208,7 +253,7 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**VS Code**
+<strong>VS Code</strong>
 
 </td>
 
@@ -220,9 +265,10 @@ I enjoy building server-side applications, working with structured data, and und
 
 <br/><br/>
 
-**Postman**
+<strong>Postman</strong>
 
 </td>
+
 </tr>
 </table>
 
@@ -238,15 +284,18 @@ I enjoy building server-side applications, working with structured data, and und
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/01-API%20ENGINEERING-7667F4?style=flat-square"/>
 
-### ⚡ API Development
+<h3>⚡ API Development</h3>
 
+<p>
 Building structured APIs and connecting applications with backend services.
+</p>
 
-`REST API` `HTTP` `Routing`
+<code>REST API</code> <code>HTTP</code> <code>Routing</code>
 
 </td>
 
@@ -254,25 +303,31 @@ Building structured APIs and connecting applications with backend services.
 
 <img src="https://img.shields.io/badge/02-DATABASE%20DESIGN-42BFAF?style=flat-square"/>
 
-### 🗄️ Database Engineering
+<h3>🗄️ Database Engineering</h3>
 
+<p>
 Designing relational structures and working with data using SQL.
+</p>
 
-`PostgreSQL` `SQL` `Data Modeling`
+<code>PostgreSQL</code> <code>SQL</code> <code>Data Modeling</code>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 <img src="https://img.shields.io/badge/03-SECURITY%20%26%20AUTH-FF879B?style=flat-square"/>
 
-### 🔐 Application Security
+<h3>🔐 Application Security</h3>
 
+<p>
 Exploring authentication, authorization, and secure application design.
+</p>
 
-`Authentication` `Authorization`
+<code>Authentication</code> <code>Authorization</code>
 
 </td>
 
@@ -280,13 +335,16 @@ Exploring authentication, authorization, and secure application design.
 
 <img src="https://img.shields.io/badge/04-BACKEND%20ARCHITECTURE-579CF6?style=flat-square"/>
 
-### ⚙️ Backend Architecture
+<h3>⚙️ Backend Architecture</h3>
 
+<p>
 Learning to develop organized, maintainable, and modular applications.
+</p>
 
-`Clean Code` `Modular Design`
+<code>Clean Code</code> <code>Modular Design</code>
 
 </td>
+
 </tr>
 </table>
 
@@ -305,7 +363,7 @@ Learning to develop organized, maintainable, and modular applications.
 <br/><br/>
 
 <a href="https://github.com/sam-rezaei?tab=repositories">
-View all repositories →
+<strong>View all repositories →</strong>
 </a>
 
 </div>
@@ -317,9 +375,13 @@ View all repositories →
 <div align="center">
 
 <a href="https://github.com/sam-rezaei?tab=repositories">Repositories</a>
+
 &nbsp; ✦ &nbsp;
+
 <a href="https://github.com/sam-rezaei?tab=overview">Contributions</a>
+
 &nbsp; ✦ &nbsp;
+
 <a href="https://github.com/sam-rezaei?tab=stars">Stars</a>
 
 <br/><br/>
@@ -337,8 +399,12 @@ View all repositories →
 
 <br/>
 
-**Thanks for visiting my GitHub profile! ✨**
+<strong>Thanks for visiting my GitHub profile! ✨</strong>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:65D6C5,50:78A9F8,100:8B7CF6&height=105&section=footer"/>
+<br/><br/>
+
+<!-- GEOMETRIC ANIMATED FOOTER - NO WAVE -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=checkered&color=0:65D6C5,50:579CF6,100:8B7CF6&height=110&section=footer&text=KEEP%20BUILDING&fontSize=23&fontColor=FFFFFF&fontFamily=Manrope&animation=twinkling"/>
 
 </div>
